@@ -1,0 +1,332 @@
+vehicle_id,vehicle_type,first_detected_s,last_detected_s,frames_tracked,direction,estimated_speed_kmh,max_speed_kmh,note
+1,car,0.0,31.08,603,,NA,NA,speed outside plausible range
+2,car,0.0,0.64,14,,NA,NA,crossed <2 lines
+3,car,0.0,4.72,102,,NA,NA,crossed <2 lines
+4,car,0.0,1.68,38,towards camera,116.3,116.3,ok
+5,car,0.0,22.68,422,,NA,NA,crossed <2 lines
+6,car,0.0,11.16,236,,NA,NA,crossed <2 lines
+7,car,0.0,1.64,37,towards camera,143.1,143.1,ok
+8,car,0.0,8.32,126,,NA,NA,crossed <2 lines
+9,car,0.0,5.12,109,,NA,NA,crossed <2 lines
+10,car,0.0,2.96,66,,NA,NA,crossed <2 lines
+11,car,0.0,4.96,96,,NA,NA,crossed <2 lines
+12,truck,0.0,1.52,33,towards camera,113.4,113.4,ok
+13,car,0.0,1.08,24,towards camera,141.3,141.3,ok
+14,car,0.0,7.8,164,,NA,NA,crossed <2 lines
+15,car,0.08,39.6,775,away from camera,3.6,16.5,ok
+16,truck,0.32,18.04,346,away from camera,10.6,23.4,ok
+17,car,0.52,33.68,658,away from camera,6.4,7.0,ok
+18,truck,0.6,14.44,239,,NA,NA,crossed <2 lines
+20,car,0.64,0.92,7,,NA,NA,crossed <2 lines
+23,car,1.12,1.36,6,,NA,NA,crossed <2 lines
+24,car,1.16,4.64,75,towards camera,65.8,138.1,ok
+25,bus,1.28,4.44,68,towards camera,66.4,145.2,ok
+27,car,1.52,42.4,827,away from camera,3.8,10.0,ok
+29,truck,1.96,2.28,9,,NA,NA,crossed <2 lines
+32,car,2.6,5.4,57,towards camera,64.6,135.3,ok
+34,car,2.88,5.96,64,towards camera,62.4,131.9,ok
+35,car,3.28,5.56,48,towards camera,68.3,150.2,ok
+36,truck,3.32,3.8,11,,NA,NA,crossed <2 lines
+37,truck,3.72,10.52,143,towards camera,49.6,102.0,ok
+39,car,4.28,8.04,77,towards camera,48.0,107.7,ok
+40,car,4.44,37.0,644,away from camera,8.0,9.0,ok
+41,car,4.6,8.04,71,towards camera,62.0,136.2,ok
+42,car,5.0,8.76,79,towards camera,50.3,106.2,ok
+43,truck,5.32,26.36,371,away from camera,11.1,24.8,ok
+44,car,5.6,8.24,54,towards camera,68.6,137.0,ok
+46,car,6.16,47.6,817,away from camera,4.1,13.1,ok
+47,car,6.16,9.72,77,towards camera,60.0,128.6,ok
+48,car,6.64,9.56,63,towards camera,67.3,147.1,ok
+50,bus,7.28,7.52,7,,NA,NA,crossed <2 lines
+51,car,7.28,10.56,72,towards camera,69.8,142.9,ok
+52,car,8.04,12.6,94,towards camera,45.1,100.7,ok
+55,car,9.32,12.68,66,towards camera,63.1,132.2,ok
+57,car,9.96,11.88,39,towards camera,139.4,139.4,ok
+58,car,10.16,19.84,201,away from camera,24.7,24.7,ok
+59,car,10.52,12.6,39,towards camera,144.5,144.5,ok
+60,bus,10.64,14.4,73,towards camera,63.5,138.5,ok
+61,car,10.72,13.92,63,towards camera,67.0,138.1,ok
+62,car,11.36,50.44,762,away from camera,17.6,26.8,ok
+63,car,11.72,12.6,19,,NA,NA,crossed <2 lines
+66,car,12.52,15.08,53,towards camera,63.0,126.2,ok
+67,car,12.52,30.56,231,,NA,NA,crossed <2 lines
+69,car,12.92,15.8,60,towards camera,69.1,141.8,ok
+70,car,13.2,15.08,41,towards camera,97.3,97.3,ok
+71,car,13.4,16.64,70,towards camera,52.7,100.6,ok
+76,car,14.6,18.32,78,towards camera,53.1,112.2,ok
+80,car,15.24,51.6,731,away from camera,21.2,31.8,ok
+83,car,15.56,17.92,53,towards camera,66.7,141.7,ok
+84,car,16.24,19.44,70,towards camera,61.3,131.6,ok
+85,car,16.24,19.16,64,towards camera,67.0,129.0,ok
+86,car,16.44,19.84,75,,NA,NA,crossed <2 lines
+87,car,16.84,17.0,5,,NA,NA,crossed <2 lines
+89,car,17.36,19.84,58,towards camera,46.2,46.2,ok
+90,car,17.68,21.52,53,towards camera,142.7,142.7,ok
+93,car,18.68,19.84,22,,NA,NA,crossed <2 lines
+94,car,19.36,19.84,13,,NA,NA,crossed <2 lines
+95,car,19.48,19.84,10,,NA,NA,crossed <2 lines
+96,car,19.52,19.84,9,,NA,NA,crossed <2 lines
+98,car,21.48,22.28,20,,NA,NA,crossed <2 lines
+99,car,21.48,27.8,129,,NA,NA,crossed <2 lines
+100,truck,21.48,33.48,248,away from camera,12.8,19.4,ok
+101,car,21.48,22.76,31,towards camera,134.9,134.9,ok
+102,bus,21.48,24.92,72,towards camera,64.3,134.0,ok
+103,car,22.16,41.04,392,away from camera,11.2,13.1,ok
+105,car,22.36,25.92,76,towards camera,61.4,130.2,ok
+107,car,22.48,25.32,61,towards camera,67.0,137.5,ok
+108,car,22.52,26.28,81,towards camera,66.8,141.9,ok
+109,car,22.8,24.4,33,,NA,NA,crossed <2 lines
+110,car,23.76,36.0,228,away from camera,13.9,24.2,ok
+112,car,25.04,26.84,39,towards camera,131.5,131.5,ok
+113,car,25.12,27.8,56,towards camera,66.2,145.9,ok
+114,car,25.32,42.0,351,away from camera,13.0,16.0,ok
+115,car,26.08,28.2,44,towards camera,75.3,149.8,ok
+116,car,26.32,29.04,54,towards camera,77.5,162.4,ok
+117,car,26.56,36.16,196,away from camera,24.9,24.9,ok
+118,car,26.8,28.64,39,towards camera,141.5,141.5,ok
+119,car,28.28,31.36,64,towards camera,64.5,134.3,ok
+122,car,29.0,36.12,106,,NA,NA,crossed <2 lines
+123,car,29.04,43.4,293,away from camera,15.5,22.2,ok
+124,car,29.2,33.52,86,towards camera,65.3,136.1,ok
+125,car,29.56,33.28,74,,NA,NA,crossed <2 lines
+126,car,29.92,38.4,168,away from camera,31.0,31.0,ok
+127,car,31.28,34.44,67,towards camera,43.0,43.0,ok
+128,truck,31.72,48.48,321,away from camera,20.0,35.4,ok
+129,car,31.88,35.08,67,towards camera,82.1,165.5,ok
+130,truck,32.24,37.92,121,towards camera,55.5,122.1,ok
+131,car,33.96,48.48,282,away from camera,16.7,25.5,ok
+132,car,34.6,34.8,5,,NA,NA,crossed <2 lines
+134,car,34.96,37.44,52,towards camera,69.8,140.3,ok
+135,car,35.36,41.04,98,towards camera,58.5,131.8,ok
+138,car,35.88,39.8,83,towards camera,59.4,118.5,ok
+140,car,36.12,39.08,66,towards camera,50.9,50.9,ok
+142,car,37.36,45.48,166,away from camera,21.3,39.8,ok
+145,car,37.76,51.52,287,away from camera,17.8,29.1,ok
+147,car,39.24,39.48,5,,NA,NA,crossed <2 lines
+150,car,40.0,48.84,176,away from camera,20.8,38.5,ok
+151,car,40.48,43.6,67,towards camera,68.4,146.7,ok
+152,car,40.88,44.44,73,towards camera,70.6,156.0,ok
+153,car,42.2,46.08,74,towards camera,54.5,116.7,ok
+154,car,42.48,54.56,245,away from camera,18.5,32.1,ok
+155,car,42.72,47.44,90,towards camera,66.8,138.6,ok
+157,car,42.92,44.68,34,towards camera,50.4,50.4,ok
+161,car,43.12,46.56,70,towards camera,64.7,136.2,ok
+167,car,43.8,53.16,189,away from camera,21.7,37.3,ok
+168,car,44.2,54.32,209,away from camera,24.2,38.9,ok
+169,car,44.88,45.44,14,,NA,NA,crossed <2 lines
+170,car,45.2,48.24,65,towards camera,72.6,147.3,ok
+171,car,45.24,48.84,76,towards camera,64.0,129.7,ok
+172,car,45.6,54.6,181,away from camera,23.2,39.9,ok
+174,car,46.96,54.88,167,away from camera,24.3,46.5,ok
+175,car,47.24,54.88,163,away from camera,26.9,46.6,ok
+176,car,47.56,50.6,66,towards camera,75.1,155.0,ok
+177,car,48.08,52.8,97,towards camera,64.4,138.7,ok
+178,car,48.28,51.92,75,towards camera,60.6,127.4,ok
+180,truck,49.04,54.88,123,,NA,NA,crossed <2 lines
+181,car,49.4,58.32,161,away from camera,21.9,48.5,ok
+182,car,49.84,54.88,108,away from camera,49.9,49.9,ok
+183,car,50.04,53.04,64,towards camera,75.3,167.3,ok
+184,car,50.08,54.88,103,away from camera,49.9,49.9,ok
+185,car,52.04,54.88,62,away from camera,51.5,51.5,ok
+187,car,52.04,54.88,62,,NA,NA,crossed <2 lines
+192,car,52.92,54.88,40,,NA,NA,crossed <2 lines
+193,car,53.08,54.88,40,,NA,NA,crossed <2 lines
+194,car,53.08,62.68,187,away from camera,21.6,25.2,ok
+195,car,53.36,54.88,34,,NA,NA,crossed <2 lines
+196,truck,53.48,53.76,6,,NA,NA,crossed <2 lines
+198,car,53.96,54.88,22,,NA,NA,crossed <2 lines
+199,car,54.36,59.2,81,towards camera,51.0,102.5,ok
+202,truck,56.0,56.96,22,,NA,NA,crossed <2 lines
+203,car,56.0,62.88,141,away from camera,30.3,59.2,ok
+204,car,56.0,62.24,122,away from camera,18.1,18.1,ok
+205,car,56.0,56.44,11,,NA,NA,crossed <2 lines
+206,car,56.0,60.32,94,,NA,NA,crossed <2 lines
+207,car,56.0,59.4,73,,NA,NA,crossed <2 lines
+208,car,56.0,57.08,25,towards camera,159.1,159.1,ok
+209,car,56.0,57.48,35,towards camera,150.9,150.9,ok
+210,car,56.0,57.96,43,,NA,NA,crossed <2 lines
+211,car,56.0,58.48,55,towards camera,106.0,106.0,ok
+212,car,56.0,58.08,31,,NA,NA,crossed <2 lines
+213,car,56.24,58.88,57,towards camera,74.1,157.8,ok
+214,car,56.8,62.36,122,away from camera,51.8,51.8,ok
+215,car,57.0,60.04,64,towards camera,52.5,109.7,ok
+216,car,57.0,59.84,61,towards camera,66.2,149.6,ok
+217,car,57.24,64.84,164,away from camera,26.4,53.6,ok
+218,car,58.24,60.92,59,towards camera,73.0,149.3,ok
+220,car,58.6,59.04,8,,NA,NA,crossed <2 lines
+221,car,58.64,65.56,148,away from camera,29.8,56.5,ok
+222,car,58.72,61.04,51,towards camera,141.9,141.9,ok
+223,car,58.8,61.92,71,towards camera,51.0,117.0,ok
+224,car,58.92,62.28,76,towards camera,58.8,125.0,ok
+225,car,59.04,63.8,108,towards camera,71.8,148.3,ok
+227,car,59.32,67.44,184,away from camera,30.1,59.4,ok
+228,car,60.0,66.48,138,away from camera,29.1,55.4,ok
+230,car,60.72,63.56,63,towards camera,52.2,110.6,ok
+231,car,61.04,63.84,64,towards camera,59.1,123.4,ok
+232,car,61.24,64.24,69,towards camera,52.6,110.8,ok
+233,car,61.56,64.8,66,towards camera,53.1,107.0,ok
+234,car,61.8,68.52,149,away from camera,27.0,50.9,ok
+236,car,62.68,70.08,165,away from camera,27.8,54.3,ok
+237,car,62.92,65.28,52,towards camera,106.8,106.8,ok
+239,car,63.32,66.12,64,towards camera,57.4,119.6,ok
+241,car,63.8,71.36,150,away from camera,27.3,49.6,ok
+242,car,63.8,67.04,74,towards camera,53.3,107.8,ok
+243,car,63.92,67.16,74,towards camera,53.6,107.5,ok
+244,car,64.12,67.8,83,towards camera,60.0,126.0,ok
+247,car,64.68,71.56,147,away from camera,27.1,50.1,ok
+248,car,64.72,74.52,208,away from camera,28.1,52.6,ok
+249,car,64.8,68.2,79,towards camera,52.9,106.0,ok
+250,car,65.88,69.24,76,towards camera,59.9,129.8,ok
+251,car,66.12,69.24,70,towards camera,64.0,141.3,ok
+252,truck,66.36,69.76,75,towards camera,52.2,107.0,ok
+253,car,66.64,72.04,116,away from camera,50.3,50.3,ok
+254,car,67.16,76.68,190,away from camera,28.9,57.3,ok
+256,car,67.2,75.28,160,away from camera,26.7,52.6,ok
+257,car,67.64,71.96,90,towards camera,49.8,115.4,ok
+258,car,67.88,70.56,60,towards camera,61.7,130.9,ok
+259,car,67.88,71.64,79,towards camera,61.6,145.3,ok
+261,car,68.6,71.68,65,towards camera,62.7,142.0,ok
+262,car,69.04,69.44,11,,NA,NA,crossed <2 lines
+263,truck,69.16,80.16,206,away from camera,32.1,62.2,ok
+264,car,69.24,72.8,75,towards camera,64.3,131.5,ok
+265,car,69.6,77.84,175,away from camera,29.7,56.6,ok
+269,truck,71.16,81.44,213,away from camera,27.4,50.7,ok
+270,car,71.16,73.92,66,towards camera,61.4,129.8,ok
+271,truck,71.68,74.88,71,towards camera,96.9,96.9,ok
+272,car,71.84,75.44,79,towards camera,31.6,31.6,ok
+275,car,72.4,74.64,48,towards camera,132.7,132.7,ok
+276,car,72.4,79.8,154,away from camera,30.0,54.9,ok
+278,car,72.64,75.44,60,towards camera,41.8,41.8,ok
+281,car,72.84,78.32,116,towards camera,53.3,111.2,ok
+284,car,73.28,77.6,91,towards camera,65.0,137.7,ok
+285,car,73.48,77.6,86,towards camera,45.4,95.1,ok
+286,car,73.6,73.92,9,,NA,NA,crossed <2 lines
+287,car,74.12,78.96,101,away from camera,30.7,58.1,ok
+288,car,74.12,74.28,5,,NA,NA,crossed <2 lines
+289,truck,74.44,78.76,89,towards camera,44.7,97.8,ok
+292,car,75.64,75.84,6,,NA,NA,crossed <2 lines
+293,car,75.64,82.96,152,away from camera,24.3,47.8,ok
+294,car,75.64,75.8,5,,NA,NA,crossed <2 lines
+295,car,75.64,79.52,83,towards camera,54.6,122.6,ok
+297,truck,75.8,81.48,120,away from camera,39.6,81.3,ok
+301,car,76.2,79.12,62,towards camera,60.4,128.7,ok
+302,car,76.96,83.68,143,away from camera,29.1,54.4,ok
+303,car,77.12,81.24,88,towards camera,52.2,112.0,ok
+304,car,77.12,80.88,79,towards camera,59.8,132.5,ok
+305,car,77.24,81.64,92,towards camera,49.3,102.2,ok
+307,car,77.68,80.2,51,towards camera,105.5,105.5,ok
+309,car,77.76,83.44,122,away from camera,56.1,56.1,ok
+312,car,78.92,86.32,157,away from camera,30.3,59.2,ok
+314,car,79.12,82.32,69,towards camera,59.4,129.7,ok
+317,truck,79.76,82.48,60,towards camera,113.4,113.4,ok
+319,truck,79.92,80.16,5,,NA,NA,crossed <2 lines
+320,car,80.2,87.44,155,away from camera,36.7,74.1,ok
+321,car,80.2,88.44,178,away from camera,27.8,53.3,ok
+322,car,80.28,83.52,73,towards camera,50.0,106.8,ok
+323,car,80.56,83.12,58,towards camera,122.6,122.6,ok
+324,car,82.16,84.96,63,towards camera,110.0,110.0,ok
+325,car,82.32,85.84,76,towards camera,47.4,98.7,ok
+327,car,82.48,84.64,50,towards camera,129.7,129.7,ok
+328,car,82.64,85.28,60,towards camera,32.8,32.8,ok
+330,car,82.68,86.52,82,towards camera,52.0,122.7,ok
+331,car,82.72,93.24,157,away from camera,34.5,73.5,ok
+332,car,82.76,94.92,177,away from camera,29.8,58.1,ok
+333,car,83.68,94.76,157,away from camera,16.3,49.8,ok
+334,car,83.72,88.4,95,towards camera,56.3,119.1,ok
+335,car,84.24,86.8,52,towards camera,117.5,117.5,ok
+336,truck,84.6,89.48,103,towards camera,52.8,112.9,ok
+337,car,84.64,88.36,77,towards camera,58.2,123.9,ok
+340,car,85.04,85.28,6,,NA,NA,crossed <2 lines
+341,car,85.2,85.64,7,,NA,NA,crossed <2 lines
+342,car,85.52,85.8,7,,NA,NA,crossed <2 lines
+343,car,85.52,89.88,94,away from camera,61.3,61.3,ok
+344,car,85.8,89.88,88,away from camera,74.5,74.5,ok
+345,car,85.8,89.84,87,towards camera,55.6,115.4,ok
+347,car,86.44,86.76,8,,NA,NA,crossed <2 lines
+348,car,86.76,89.88,68,towards camera,56.6,115.3,ok
+349,car,86.88,89.88,66,away from camera,60.0,60.0,ok
+351,car,87.04,89.88,62,away from camera,53.9,53.9,ok
+352,car,87.32,89.88,57,,NA,NA,crossed <2 lines
+354,car,87.56,87.84,6,,NA,NA,crossed <2 lines
+356,car,87.92,89.88,44,away from camera,71.4,71.4,ok
+357,car,87.96,94.96,90,towards camera,26.1,141.3,ok
+358,car,88.24,89.88,36,,NA,NA,crossed <2 lines
+359,car,88.28,94.36,70,towards camera,25.5,155.9,ok
+362,car,93.0,93.32,8,,NA,NA,crossed <2 lines
+363,car,93.0,98.44,103,,NA,NA,crossed <2 lines
+364,car,93.0,98.52,118,away from camera,29.0,62.0,ok
+365,car,93.0,98.56,119,away from camera,21.3,21.3,ok
+366,car,93.0,95.72,59,,NA,NA,crossed <2 lines
+367,car,93.0,95.28,53,towards camera,105.6,105.6,ok
+368,car,93.0,95.72,53,,NA,NA,crossed <2 lines
+369,car,93.0,97.36,95,towards camera,59.1,125.0,ok
+370,car,93.08,100.48,158,away from camera,26.4,50.3,ok
+372,car,94.6,102.68,157,away from camera,27.7,60.6,ok
+373,car,94.64,99.32,95,towards camera,61.9,127.9,ok
+374,car,94.88,102.72,166,away from camera,27.5,55.6,ok
+375,car,94.92,102.88,168,away from camera,31.1,64.3,ok
+376,car,94.92,100.6,100,towards camera,60.3,119.3,ok
+379,car,96.44,97.36,20,towards camera,138.2,138.2,ok
+380,car,96.72,104.64,171,away from camera,27.4,55.8,ok
+381,car,96.8,100.92,86,towards camera,58.1,120.2,ok
+382,car,97.16,102.56,113,towards camera,61.6,131.8,ok
+385,car,98.16,106.56,187,away from camera,27.5,58.6,ok
+386,car,98.32,98.6,7,,NA,NA,crossed <2 lines
+387,car,98.8,105.84,142,away from camera,35.2,71.7,ok
+388,car,99.24,104.16,110,towards camera,65.6,138.3,ok
+390,car,99.96,109.48,198,away from camera,26.6,57.8,ok
+391,truck,99.96,105.12,117,towards camera,58.6,117.3,ok
+392,car,100.08,102.52,55,away from camera,67.8,67.8,ok
+393,truck,100.56,101.64,25,,NA,NA,crossed <2 lines
+394,car,100.92,107.44,146,away from camera,33.1,62.5,ok
+395,truck,101.52,103.2,38,,NA,NA,crossed <2 lines
+396,truck,101.68,112.2,221,away from camera,31.5,64.8,ok
+397,car,102.56,108.76,132,away from camera,52.0,52.0,ok
+400,car,102.92,107.48,102,towards camera,71.4,153.0,ok
+402,car,103.16,106.72,82,towards camera,37.8,37.8,ok
+403,car,103.24,108.16,107,towards camera,65.7,129.0,ok
+404,car,103.48,106.64,74,towards camera,58.7,124.3,ok
+405,car,104.16,104.48,7,,NA,NA,crossed <2 lines
+407,car,104.56,111.56,140,away from camera,26.9,60.9,ok
+408,car,104.8,109.68,103,away from camera,31.9,68.0,ok
+409,car,105.44,108.16,57,towards camera,70.3,150.0,ok
+410,car,105.56,112.44,143,away from camera,28.4,57.9,ok
+411,car,106.16,109.4,64,towards camera,59.0,119.3,ok
+412,car,106.16,109.6,69,towards camera,67.3,141.5,ok
+414,car,106.92,107.28,10,,NA,NA,crossed <2 lines
+415,car,107.2,114.92,159,away from camera,28.8,59.8,ok
+416,car,107.2,110.88,79,towards camera,59.0,121.5,ok
+418,car,107.36,110.72,71,towards camera,68.5,148.0,ok
+419,car,107.64,116.08,156,away from camera,28.8,61.3,ok
+423,car,108.52,108.88,8,,NA,NA,crossed <2 lines
+425,car,108.76,117.4,184,away from camera,27.7,59.1,ok
+426,car,108.88,116.76,136,away from camera,29.5,63.0,ok
+428,car,109.0,116.36,158,away from camera,26.3,54.3,ok
+429,car,109.0,116.04,151,away from camera,28.1,59.5,ok
+431,car,109.04,111.76,63,towards camera,69.0,141.0,ok
+432,truck,109.24,114.24,105,towards camera,53.0,106.0,ok
+434,car,109.56,118.24,176,away from camera,25.4,51.2,ok
+435,car,109.72,112.44,61,towards camera,69.1,139.1,ok
+441,car,111.2,114.2,59,towards camera,70.2,159.8,ok
+442,truck,111.52,113.52,39,towards camera,142.5,142.5,ok
+443,car,111.76,117.8,121,away from camera,29.3,62.5,ok
+445,car,112.0,115.64,74,towards camera,54.2,111.0,ok
+450,truck,112.44,113.0,8,,NA,NA,crossed <2 lines
+465,motorcycle,113.56,114.16,13,,NA,NA,crossed <2 lines
+466,car,113.6,117.56,85,towards camera,56.2,119.9,ok
+467,car,114.0,119.88,128,away from camera,28.5,59.7,ok
+468,car,114.2,118.28,87,towards camera,72.9,150.2,ok
+469,car,114.36,114.64,6,,NA,NA,crossed <2 lines
+470,car,114.6,119.04,96,towards camera,57.9,125.1,ok
+471,car,114.72,119.88,105,away from camera,39.2,80.6,ok
+472,car,114.76,118.92,89,towards camera,80.3,173.6,ok
+473,car,115.52,119.88,95,away from camera,62.6,62.6,ok
+474,car,115.56,119.88,94,towards camera,74.2,156.3,ok
+477,car,116.72,119.88,70,away from camera,68.8,68.8,ok
+478,car,117.04,119.88,64,,NA,NA,crossed <2 lines
+479,car,117.32,119.88,57,away from camera,79.6,79.6,ok
+480,car,117.76,119.88,47,away from camera,76.8,76.8,ok
+481,car,118.6,119.88,30,,NA,NA,crossed <2 lines
+484,car,119.24,119.88,16,,NA,NA,crossed <2 lines
+485,car,119.32,119.88,15,,NA,NA,crossed <2 lines
+486,car,119.32,119.88,15,,NA,NA,crossed <2 lines

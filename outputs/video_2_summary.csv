@@ -1,0 +1,84 @@
+vehicle_id,vehicle_type,first_detected_s,last_detected_s,frames_tracked,direction,estimated_speed_kmh,max_speed_kmh,note
+1,car,0.0,1.3,14,,NA,NA,crossed <2 lines
+2,car,0.0,2.1,20,,NA,NA,crossed <2 lines
+3,car,0.0,3.6,37,towards camera,54.2,84.2,ok
+4,motorcycle,0.0,1.0,11,,NA,NA,crossed <2 lines
+5,car,0.0,25.9,260,,NA,NA,crossed <2 lines
+6,car,0.0,6.2,63,towards camera,66.6,93.2,ok
+7,car,0.0,4.9,50,towards camera,60.7,90.5,ok
+8,truck,0.0,2.4,24,towards camera,39.9,39.9,ok
+9,truck,0.0,1.8,19,,NA,NA,crossed <2 lines
+10,motorcycle,0.0,1.1,12,,NA,NA,crossed <2 lines
+11,car,0.0,25.9,211,,NA,NA,crossed <2 lines
+12,motorcycle,0.0,3.0,31,towards camera,73.8,107.8,ok
+13,car,0.0,4.2,43,towards camera,75.3,102.3,ok
+14,car,0.0,25.9,257,,NA,NA,crossed <2 lines
+15,car,0.3,15.6,147,,NA,NA,crossed <2 lines
+16,motorcycle,1.0,2.8,19,towards camera,60.1,91.3,ok
+21,car,1.4,4.2,7,,NA,NA,crossed <2 lines
+23,motorcycle,1.4,4.1,28,,NA,NA,crossed <2 lines
+36,car,1.9,9.5,77,towards camera,87.3,125.1,ok
+37,car,1.9,7.1,53,towards camera,68.2,68.2,ok
+51,motorcycle,2.6,6.5,40,towards camera,62.6,99.1,ok
+52,motorcycle,2.7,14.7,6,towards camera,7.5,7.5,ok
+63,motorcycle,3.9,5.5,16,,NA,NA,crossed <2 lines
+65,car,4.0,12.7,67,,NA,NA,crossed <2 lines
+73,truck,4.8,10.2,53,,NA,NA,crossed <2 lines
+77,truck,5.3,9.8,38,,NA,NA,crossed <2 lines
+82,car,5.9,14.6,77,towards camera,71.0,103.8,ok
+83,car,6.0,13.7,78,towards camera,89.4,128.6,ok
+85,car,6.2,6.8,7,,NA,NA,crossed <2 lines
+87,car,6.3,25.9,195,towards camera,9.2,34.1,ok
+90,car,6.4,20.9,105,,NA,NA,crossed <2 lines
+91,car,6.7,11.0,16,,NA,NA,crossed <2 lines
+92,truck,7.1,9.0,18,away from camera,31.6,31.6,ok
+98,motorcycle,7.7,10.8,32,towards camera,63.2,63.2,ok
+100,motorcycle,8.0,10.2,23,,NA,NA,crossed <2 lines
+106,car,8.3,25.9,172,,NA,NA,crossed <2 lines
+109,car,8.5,13.6,40,away from camera,25.1,25.1,ok
+111,car,8.6,14.6,61,towards camera,71.3,71.3,ok
+113,motorcycle,8.7,12.3,37,,NA,NA,crossed <2 lines
+117,car,9.0,15.3,63,towards camera,81.3,148.7,ok
+120,car,9.4,10.6,9,,NA,NA,crossed <2 lines
+121,motorcycle,9.7,10.6,10,,NA,NA,crossed <2 lines
+124,car,10.6,25.9,153,towards camera,21.7,21.7,ok
+133,motorcycle,11.4,13.0,17,,NA,NA,crossed <2 lines
+136,car,11.7,15.2,30,,NA,NA,crossed <2 lines
+138,truck,12.2,13.2,11,,NA,NA,crossed <2 lines
+141,motorcycle,12.9,15.4,25,,NA,NA,crossed <2 lines
+142,car,13.0,25.9,130,towards camera,9.1,9.1,ok
+144,motorcycle,13.6,16.5,29,,NA,NA,crossed <2 lines
+146,motorcycle,14.1,16.7,27,,NA,NA,crossed <2 lines
+147,car,14.1,24.6,96,,NA,NA,crossed <2 lines
+149,motorcycle,14.3,18.9,47,,NA,NA,crossed <2 lines
+150,car,14.3,25.9,112,,NA,NA,crossed <2 lines
+152,motorcycle,14.6,18.3,38,,NA,NA,crossed <2 lines
+159,car,15.6,16.9,11,,NA,NA,crossed <2 lines
+160,car,15.7,25.9,86,,NA,NA,crossed <2 lines
+164,motorcycle,16.1,19.2,25,,NA,NA,crossed <2 lines
+166,motorcycle,16.3,17.5,13,,NA,NA,crossed <2 lines
+167,car,16.6,20.6,39,away from camera,34.3,34.3,ok
+168,motorcycle,17.2,17.8,7,,NA,NA,crossed <2 lines
+170,motorcycle,17.4,22.6,53,,NA,NA,crossed <2 lines
+171,motorcycle,17.4,22.1,43,,NA,NA,crossed <2 lines
+173,truck,18.1,25.9,68,,NA,NA,crossed <2 lines
+174,car,18.5,22.7,38,,NA,NA,crossed <2 lines
+175,car,18.5,25.9,73,,NA,NA,crossed <2 lines
+177,motorcycle,18.9,20.1,13,,NA,NA,crossed <2 lines
+178,car,18.9,25.0,50,,NA,NA,crossed <2 lines
+181,motorcycle,19.3,19.8,6,,NA,NA,crossed <2 lines
+182,car,19.4,25.6,41,away from camera,12.2,12.2,ok
+183,motorcycle,19.6,25.9,64,,NA,NA,crossed <2 lines
+185,car,19.7,25.9,48,,NA,NA,crossed <2 lines
+188,motorcycle,20.3,25.1,19,,NA,NA,crossed <2 lines
+189,motorcycle,21.0,25.9,35,,NA,NA,crossed <2 lines
+190,car,22.3,25.0,28,,NA,NA,crossed <2 lines
+194,car,23.2,25.4,22,,NA,NA,crossed <2 lines
+197,car,23.5,25.9,25,,NA,NA,crossed <2 lines
+198,motorcycle,23.6,24.7,8,,NA,NA,crossed <2 lines
+200,car,24.1,25.9,15,away from camera,32.5,32.5,ok
+201,motorcycle,24.2,25.9,18,,NA,NA,crossed <2 lines
+202,car,24.2,25.9,18,,NA,NA,crossed <2 lines
+203,car,24.3,25.9,17,,NA,NA,crossed <2 lines
+205,car,24.5,24.9,5,,NA,NA,crossed <2 lines
+207,car,24.7,25.9,12,,NA,NA,crossed <2 lines

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pt
+.DS_Store
+accident_cache/
+videos/*.mp4
+outputs/*.mp4
