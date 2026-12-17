@@ -55,7 +55,7 @@ Detection Demo" (CC BY, see `videos_anpr/ATTRIBUTION.txt`), 22 s of close-up tra
 
 ![ANPR](docs/anpr.jpg)
 
-Annotated video: see the Releases page (`anpr-v1`). That clip already has the uploader's cyan boxes and plate text drawn
+Annotated video: [anpr-v1 release](https://github.com/dilloncruz5/detect-technology-assignment-vehicle-tracking/releases/tag/anpr-v1). That clip already has the uploader's cyan boxes and plate text drawn
 on it, so you'll see two sets of annotations. My script paints that cyan out before OCR so it can't read their text
 instead of the real plate.
 
