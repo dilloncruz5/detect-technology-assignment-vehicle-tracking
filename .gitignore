@@ -5,3 +5,4 @@ __pycache__/
 accident_cache/
 videos/*.mp4
 outputs/*.mp4
+outputs_anpr/*.mp4

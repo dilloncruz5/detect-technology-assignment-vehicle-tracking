@@ -1,0 +1,4 @@
+anpr_source.mp4
+"ANPR India Detection Demo" by SmartCow, https://www.youtube.com/watch?v=dyf5c1iX5Xc
+Licence: Creative Commons Attribution (CC BY), as shown on the YouTube page.
+Unmodified download (1080p). The clip has the uploader's own cyan boxes and plate text drawn on it.

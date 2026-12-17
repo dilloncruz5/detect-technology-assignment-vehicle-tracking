@@ -43,6 +43,50 @@ speed bursts, and neighbours swerving. When the score passes a threshold the out
 On video 2 it first fires at 15.1 s on the fallen bike and nowhere else in that clip. We tuned it on that one clip and
 haven't tested it on the other two videos, so expect false alarms elsewhere.
 
+## Optional: number plate reading (`anpr.py`)
+
+A separate script (`main.py` is untouched). It tracks vehicles, reads plates with EasyOCR, and votes across frames so
+each vehicle ID gets one plate. Plate-format rules (Indian style, e.g. `AP10AR0658`) decide which text counts as a plate
+and fix position-based mix-ups such as `O` vs `0`. Output goes to `outputs_anpr/`.
+
+**None of the three company videos can be used for this.** Plates there are tiny or not facing the camera. A 150-frame
+run on video 1 found 0 plates across 40 tracked vehicles. So I tested on a different clip: SmartCow's "ANPR India
+Detection Demo" (CC BY, see `videos_anpr/ATTRIBUTION.txt`), 22 s of close-up traffic.
+
+![ANPR](docs/anpr.jpg)
+
+Annotated video: see the Releases page (`anpr-v1`). That clip already has the uploader's cyan boxes and plate text drawn
+on it, so you'll see two sets of annotations. My script paints that cyan out before OCR so it can't read their text
+instead of the real plate.
+
+| | |
+|---|---|
+| Vehicles tracked | 44 |
+| Vehicles given a plate | 10 |
+| Plates I could check by eye | 9 |
+| Exactly right | **6 of 9 (67%)** |
+| Average character similarity on those 9 | 0.92 |
+| Speed | 1.4 FPS, CPU only (OCR is the slow part) |
+
+The three wrong ones are one character off (`TS09PI1619` vs `TS09PA1619`), two characters off (`GI3EB1617` vs
+`TS13EB1617`), and mostly wrong (`PO98O3996` vs `AP09BG3996`). One more read (`AP09CP3546`) couldn't be checked because the
+plate is partly hidden. Only 10 of 44 vehicles got a read at all, mainly because motorcycles, distant vehicles and
+partly hidden plates are skipped or unreadable. Of the 12 large non-motorcycle vehicles I inspected with no read, about
+two had a plate you could read by eye (small, at an angle).
+
+How honest is this number? The "right answer" for each plate is me reading the saved crops in
+`outputs_anpr/crops/`, not an independent labeller, and it's 9 plates from one clip. Treat it as "works on clear,
+front-on plates, struggles otherwise", not as a benchmark. Details are in `outputs_anpr/anpr_evaluation.csv`.
+
+A bug I caught along the way: my first run read text from frames that already had my own labels drawn on them, so two
+vehicles "got" another car's plate. Fixed by always reading from the untouched frame; the numbers above are from the fixed
+version.
+
+```bash
+pip install -r requirements-anpr.txt
+python anpr.py videos_anpr/anpr_source.mp4 --strip-cyan --name anpr_demo
+```
+
 ## Run it
 ```bash
 python3.12 -m venv .venv && source .venv/bin/activate
@@ -61,4 +105,4 @@ Weights download automatically. Expect roughly 2-4 frames/s on a laptop, so abou
 - The input videos, annotated output videos and the problem statement are not in this repo (not ours to redistribute, and
   too large). Summaries and screenshots are in `outputs/` and `docs/`.
 
-Licence: MIT.
+Licence: MIT for the code. The demo clip in `videos_anpr/` is CC BY (SmartCow).
