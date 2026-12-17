@@ -102,7 +102,7 @@ Weights download automatically. Expect roughly 2-4 frames/s on a laptop, so abou
 - Per-segment ("max") speeds are noisy, especially at 10 fps.
 - Blurry or dense footage fragments IDs, and parked vehicles get no speed.
 - COCO has no auto-rickshaw class, so those show up as car, motorcycle or truck.
-- The input videos, annotated output videos and the problem statement are not in this repo (not ours to redistribute, and
-  too large). Summaries and screenshots are in `outputs/` and `docs/`.
+- The input videos and the problem statement are not in this repo (not ours to redistribute). Summaries and screenshots are in `outputs/` and `docs/`.
+- The annotated output videos are in the [v1.0 release](https://github.com/dilloncruz5/detect-technology-assignment-vehicle-tracking/releases/tag/v1.0) (too large for the repo itself). They show our own annotations drawn on the company's footage.
 
 Licence: MIT for the code. The demo clip in `videos_anpr/` is CC BY (SmartCow).
